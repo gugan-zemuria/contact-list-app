@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact list app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Contact list app</h1>
+    </header>
+    <main>
+        <div>
+            <form>
+                <label for="Name">Name</label><br>
+                <input
+                    type="text"
+                    name="Name"
+                    id="Name"
+                    placeholder="Enter Name">
+                <br>
+                <label for="phoneNumber">phoneNumber</label><br>
+                <input
+                    type="text"
+                    name="phoneNumber"
+                    id="phoneNumber"
+                    minlength="10"
+                    maxlength="10"
+                    pattern="[0-9]{10}"
+                    placeholder="Enter phone Number"
+                    inputmode="numeric"
+                    oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                <br>
+                <button type="submit" id="addBtn" onclick="addNumber(event)">Add</button>
+            </form>
+        </div>
+
+        <div class="secondDiv">
+            <div class="searchDiv">
+                <input type="search" id="searchNum">
+                <button class="searchBtn">search</button>
+            </div>
+            
+            <div>
+                <ul id="storeContainer"></ul>
+                <div id="letterCounts"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

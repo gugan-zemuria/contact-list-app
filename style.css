@@ -1,0 +1,125 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+body {
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: auto;
+  min-height: 100vh;
+  width: 80%;
+  margin: auto;
+}
+main {
+  width: 100%;
+  padding: 20px;
+  margin: 20px 0;
+  border: none;
+  border-radius: 8px;
+  /* box-shadow: 0 0 12px gray; */
+  background-color: transparent;
+}
+
+header {
+  text-align: center;
+}
+
+form {
+  padding: 20px;
+  max-width: 400px;
+  background-color: transparent;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(91, 90, 90, 0.735);
+  margin: 20px auto;
+}
+
+button {
+  width: 100px;
+  padding: 8px;
+  border: 1px solid gray;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+
+input {
+  width: 300px;
+  padding:8px 20px;
+  margin: 12px 0;
+  border-radius: 16px;
+  border: 1px solid gray;
+}
+
+.secondDiv {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#searchNum {
+  margin: 0;
+}
+
+
+
+#letterCounts {
+  height: auto;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 12px gray;
+}
+
+#letterCounts ul {
+  display: flex;
+  gap: 12px;
+  margin: 12px;
+}
+
+#storeContainer {
+  max-width: 100%;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.searchDiv {
+  display: flex;
+  gap: 4px;
+  justify-content: flex-end;
+}
+
+#storeContainer {
+  padding: 24px;
+  margin: 30px auto;
+  border-radius: 8px;
+}
+
+#storeContainer li {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 0 12px gray;
+}
+
+#storeContainer li p {
+  margin: 12px 0;
+}
+
+#storeContainer li button {
+  margin: 0 28px;
+}
