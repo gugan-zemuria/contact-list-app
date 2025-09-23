@@ -123,6 +123,12 @@ input {
   border-radius: 8px;
 }
 
+
+#storeContainer li h3 {
+  color: black;
+  filter: drop-shadow(10px 10px 20px white);
+}
+
 #storeContainer li p {
   margin: 12px 0;
 }
